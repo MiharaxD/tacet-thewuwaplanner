@@ -440,5 +440,44 @@
     ],
     "verified": true,
     "image": "./assets/materials/violet-coral.webp"
+  },
+  {
+    "id": "bloom-of-hearkening",
+    "name": "Bloom of Hearkening",
+    "category": "Coleta",
+    "rarity": 1,
+    "origin": "Coleta · mundo aberto",
+    "activity": "overworld",
+    "sources": [
+      "wuwa-materials"
+    ],
+    "verified": true,
+    "image": "./assets/materials/bloom-of-hearkening.webp"
+  },
+  {
+    "id": "reverie-lily",
+    "name": "Reverie Lily",
+    "category": "Coleta",
+    "rarity": 1,
+    "origin": "Coleta · mundo aberto",
+    "activity": "overworld",
+    "sources": [
+      "wuwa-materials"
+    ],
+    "verified": true,
+    "image": "./assets/materials/reverie-lily.webp"
+  },
+  {
+    "id": "miasmic-branch",
+    "name": "Miasmic Branch",
+    "category": "Coleta",
+    "rarity": 1,
+    "origin": "Coleta · mundo aberto",
+    "activity": "overworld",
+    "sources": [
+      "wuwa-materials"
+    ],
+    "verified": true,
+    "image": "./assets/materials/miasmic-branch.webp"
   }
 ]

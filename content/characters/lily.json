@@ -1,0 +1,27 @@
+{
+  "id": "lily",
+  "name": "Lily",
+  "element": "Spectro",
+  "weapon": "Pistols",
+  "rarity": 5,
+  "enemy": "exoswarm-core",
+  "forgery": "incomplete-combustor",
+  "flower": "reverie-lily",
+  "boss": "suncoveters-reach",
+  "weekly": "gold-in-memory",
+  "image": "./assets/characters/icons/lily.webp",
+  "sources": [
+    "assets-lily",
+    "wuwa-akademiya"
+  ],
+  "ascensionVerified": true,
+  "forteVerified": true,
+  "art": {
+    "icon": "./assets/characters/icons/lily.webp",
+    "banner": "./assets/characters/cards/lily.webp",
+    "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_77_UI.webp",
+    "gallery": "https://wutheringwaves.fandom.com/wiki/Lily/Gallery",
+    "card": "./assets/characters/cards/lily.webp",
+    "artSource": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_Lili_UI.webp"
+  }
+}

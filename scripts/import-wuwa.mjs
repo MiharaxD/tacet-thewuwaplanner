@@ -98,11 +98,18 @@ const imported = [];
   const files = await readdir(`${characterSource}/${folder}`);
   const image = files.find(f => /\.(webp|png)$/i.test(f));
   if (!image) throw Error(`Missing portrait in ${folder}`);
-  const texts = files.filter(f => f.endsWith('.txt'));
+  // Texto copiado de guia (.txt) ou fonte estruturada gerada por scripts/akademiya-character-source.mjs.
+  const texts = files.filter(f => f.endsWith('.txt') || f.endsWith('.akademiya.json'));
   if (!texts.length && folder !== 'Luuk') throw Error(`Missing materials in ${folder}`);
   for (const file of texts.length ? texts : [null]) {
-    let name, asc, forte, ranks, sourcePath;
-    if (file) {
+    let name, asc, forte, ranks, sourcePath, structured;
+    if (file?.endsWith('.akademiya.json')) {
+      sourcePath = `${characterSource}/${folder}/${file}`;
+      structured = await readJson(sourcePath);
+      ({ name, ascension: asc, forte, ranks } = structured);
+      if (!/^https:\/\/wuwa\.akademiya\.app\//.test(structured.source || '') || !/^\d{4}-\d{2}-\d{2}$/.test(structured.consultedAt || ''))
+        throw Error(`Invalid structured source: ${folder}/${file}`);
+    } else if (file) {
       sourcePath = `${characterSource}/${folder}/${file}`;
       const text = await readFile(sourcePath, 'utf8');
       name = text.match(/Total Ascension Materials for (.+)/)[1].trim();
@@ -142,7 +149,7 @@ const imported = [];
       }
     }
     const sourceId = `assets-${id}`;
-    putSource({ id: sourceId, url: file ? sourceUrl(sourcePath) : sourcePath, scope: `${name}: materiais de ascensão e Forte`, consultedAt: reference.consultedAt, gameVersion: null, note: file ? 'Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus.' : 'Pasta original contém somente retrato. Materiais complementados pelo guia Game8; custos por etapa seguem a tabela compartilhada.' });
+    putSource({ id: sourceId, url: file ? sourceUrl(sourcePath) : sourcePath, scope: `${name}: materiais de ascensão e Forte`, consultedAt: structured?.consultedAt || reference.consultedAt, gameVersion: null, note: structured ? `Custos extraídos de ${structured.source} (beta=false) por scripts/akademiya-character-source.mjs. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós de atributo; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus.` : file ?'Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus.' : 'Pasta original contém somente retrato. Materiais complementados pelo guia Game8; custos por etapa seguem a tabela compartilhada.' });
     const previous = catalog.characters.find(c => c.id === id);
     if (id === 'jinhsi') sources.find(s => s.id === sourceId).note = 'O resumo do texto e o catálogo original concordam: Howler Core, Elegy Tacet Core e Loong’s Pearl. A tabela por etapa foi colada de Roccia e foi descartada; preservada a tabela previamente conferida da Jinhsi.';
     imported.push({ ...previous, id, name, element: identity.element.text, weapon: identity.weapon.text, rarity: identity.rarity, enemy, forgery, flower, boss, weekly, image: assetUrl(`assets/characters/icons/${id}.webp`), sources: [...new Set([...(previous?.sources || []), sourceId, 'wuwa-akademiya'])], ascensionVerified: true, forteVerified: true, ...(folder === 'Rover' ? { ascension, sharedProgress: 'rover' } : {}) });

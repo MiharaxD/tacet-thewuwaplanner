@@ -1,0 +1,183 @@
+{
+  "name": "Hsin",
+  "characterId": 1311,
+  "source": "https://wuwa.akademiya.app/en/characters/1311",
+  "consultedAt": "2026-12-18",
+  "element": "Electro",
+  "weapon": "Rectifier",
+  "rarity": 5,
+  "ascension": [
+    {
+      "name": "LF Autopuppet Kernel",
+      "count": 4
+    },
+    {
+      "name": "MF Autopuppet Kernel",
+      "count": 12
+    },
+    {
+      "name": "HF Autopuppet Kernel",
+      "count": 12
+    },
+    {
+      "name": "FF Autopuppet Kernel",
+      "count": 4
+    },
+    {
+      "name": "Solidarity's Loneflame",
+      "count": 46
+    },
+    {
+      "name": "Bloom of Hearkening",
+      "count": 60
+    },
+    {
+      "name": "Shell Credit",
+      "count": 170000
+    }
+  ],
+  "forte": [
+    {
+      "name": "LF Autopuppet Kernel",
+      "count": 25
+    },
+    {
+      "name": "MF Autopuppet Kernel",
+      "count": 28
+    },
+    {
+      "name": "HF Autopuppet Kernel",
+      "count": 40
+    },
+    {
+      "name": "FF Autopuppet Kernel",
+      "count": 57
+    },
+    {
+      "name": "Spliced String",
+      "count": 25
+    },
+    {
+      "name": "Broken String",
+      "count": 28
+    },
+    {
+      "name": "Solidified String",
+      "count": 55
+    },
+    {
+      "name": "Melodic String",
+      "count": 67
+    },
+    {
+      "name": "Remnant of the Wheel",
+      "count": 26
+    },
+    {
+      "name": "Shell Credit",
+      "count": 2030000
+    }
+  ],
+  "ranks": [
+    [
+      {
+        "name": "LF Autopuppet Kernel",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 5000
+      }
+    ],
+    [
+      {
+        "name": "Solidarity's Loneflame",
+        "count": 3
+      },
+      {
+        "name": "Bloom of Hearkening",
+        "count": 4
+      },
+      {
+        "name": "MF Autopuppet Kernel",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 10000
+      }
+    ],
+    [
+      {
+        "name": "Solidarity's Loneflame",
+        "count": 6
+      },
+      {
+        "name": "Bloom of Hearkening",
+        "count": 8
+      },
+      {
+        "name": "MF Autopuppet Kernel",
+        "count": 8
+      },
+      {
+        "name": "Shell Credit",
+        "count": 15000
+      }
+    ],
+    [
+      {
+        "name": "Solidarity's Loneflame",
+        "count": 9
+      },
+      {
+        "name": "Bloom of Hearkening",
+        "count": 12
+      },
+      {
+        "name": "HF Autopuppet Kernel",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 20000
+      }
+    ],
+    [
+      {
+        "name": "Solidarity's Loneflame",
+        "count": 12
+      },
+      {
+        "name": "Bloom of Hearkening",
+        "count": 16
+      },
+      {
+        "name": "HF Autopuppet Kernel",
+        "count": 8
+      },
+      {
+        "name": "Shell Credit",
+        "count": 40000
+      }
+    ],
+    [
+      {
+        "name": "Solidarity's Loneflame",
+        "count": 16
+      },
+      {
+        "name": "Bloom of Hearkening",
+        "count": 20
+      },
+      {
+        "name": "FF Autopuppet Kernel",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 80000
+      }
+    ]
+  ]
+}

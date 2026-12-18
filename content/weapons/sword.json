@@ -530,6 +530,54 @@
     "ascensionVerified": true
   },
   {
+    "id": "unspoken-rue",
+    "name": "Unspoken Rue",
+    "type": "Sword",
+    "rarity": 5,
+    "enemy": "mech-core",
+    "forgery": "broken-wing-polarizer",
+    "maxLevel": 90,
+    "maxAscension": 6,
+    "ascensionCosts": [
+      {
+        "shell": 10000,
+        "mech-core-0": 6
+      },
+      {
+        "shell": 20000,
+        "broken-wing-polarizer-0": 6,
+        "mech-core-1": 6
+      },
+      {
+        "shell": 40000,
+        "broken-wing-polarizer-1": 8,
+        "mech-core-2": 4
+      },
+      {
+        "shell": 60000,
+        "broken-wing-polarizer-2": 6,
+        "mech-core-2": 6
+      },
+      {
+        "shell": 80000,
+        "broken-wing-polarizer-3": 8,
+        "mech-core-3": 4
+      },
+      {
+        "shell": 120000,
+        "broken-wing-polarizer-3": 12,
+        "mech-core-3": 8
+      }
+    ],
+    "image": "./assets/weapons/21020107.webp",
+    "sources": [
+      "weapon-skill-materials",
+      "weapon-21020107",
+      "weapon-xp-rarities"
+    ],
+    "ascensionVerified": true
+  },
+  {
     "id": "commando-of-conviction",
     "name": "Commando of Conviction",
     "type": "Sword",

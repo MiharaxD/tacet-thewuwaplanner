@@ -128,5 +128,18 @@
     ],
     "verified": true,
     "image": "./assets/materials/skyward-glazed-heart.webp"
+  },
+  {
+    "id": "remnant-of-the-wheel",
+    "name": "Remnant of the Wheel",
+    "category": "Semanal",
+    "rarity": 4,
+    "origin": "Desafio semanal",
+    "activity": "weekly",
+    "sources": [
+      "wuwa-materials"
+    ],
+    "verified": true,
+    "image": "./assets/materials/remnant-of-the-wheel.webp"
   }
 ]

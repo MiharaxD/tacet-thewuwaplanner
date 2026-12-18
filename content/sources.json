@@ -299,7 +299,7 @@
     "id": "wuwa-akademiya",
     "url": "https://wuwa.akademiya.app/en/characters",
     "scope": "Elementos, armas e raridades dos personagens importados",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Identidades da listagem pública; não certifica disponibilidade em banners."
   },
@@ -307,7 +307,7 @@
     "id": "wuwa-materials",
     "url": "https://wuwa.akademiya.app/en/materials",
     "scope": "Nomes, raridades e imagens dos materiais",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Imagens locais fornecidas pelo usuário; imagens ausentes obtidas da CDN indicada por Akademiya."
   },
@@ -315,7 +315,7 @@
     "id": "assets-aalto",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Aalto/New%20Text%20Document.txt",
     "scope": "Aalto: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -323,7 +323,7 @@
     "id": "assets-aemeath",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Aemeth/New%20Text%20Document.txt",
     "scope": "Aemeath: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -331,7 +331,7 @@
     "id": "assets-augusta",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Augusta/New%20Text%20Document.txt",
     "scope": "Augusta: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -339,7 +339,7 @@
     "id": "assets-baizhi",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Baizhi/New%20Text%20Document.txt",
     "scope": "Baizhi: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -347,7 +347,7 @@
     "id": "assets-brant",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Brant/New%20Text%20Document.txt",
     "scope": "Brant: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -355,7 +355,7 @@
     "id": "assets-buling",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Bulling/New%20Text%20Document.txt",
     "scope": "Buling: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -363,7 +363,7 @@
     "id": "assets-calcharo",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Calcharo/New%20Text%20Document.txt",
     "scope": "Calcharo: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -371,7 +371,7 @@
     "id": "assets-camellya",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Camellya/New%20Text%20Document.txt",
     "scope": "Camellya: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -379,7 +379,7 @@
     "id": "assets-cantarella",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Cantarella/New%20Text%20Document.txt",
     "scope": "Cantarella: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -387,7 +387,7 @@
     "id": "assets-carlotta",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Carlotta/New%20Text%20Document.txt",
     "scope": "Carlotta: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -395,7 +395,7 @@
     "id": "assets-cartethyia",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Cartethyia/New%20Text%20Document.txt",
     "scope": "Cartethyia: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -403,7 +403,7 @@
     "id": "assets-changli",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Changli/New%20Text%20Document.txt",
     "scope": "Changli: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -411,7 +411,7 @@
     "id": "assets-chisa",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Chisa/New%20Text%20Document.txt",
     "scope": "Chisa: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -419,7 +419,7 @@
     "id": "assets-chixia",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Chixia/New%20Text%20Document.txt",
     "scope": "Chixia: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -427,7 +427,7 @@
     "id": "assets-ciaccona",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Ciaccona/New%20Text%20Document.txt",
     "scope": "Ciaccona: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -435,7 +435,7 @@
     "id": "assets-danjin",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Danjin/New%20Text%20Document.txt",
     "scope": "Danjin: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -443,7 +443,7 @@
     "id": "assets-denia",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Denia/New%20Text%20Document.txt",
     "scope": "Denia: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -451,7 +451,7 @@
     "id": "assets-encore",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Encore/New%20Text%20Document.txt",
     "scope": "Encore: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -459,7 +459,7 @@
     "id": "assets-galbrena",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Galbrena/New%20Text%20Document.txt",
     "scope": "Galbrena: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -467,7 +467,7 @@
     "id": "assets-hiyuki",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Hiyuki/New%20Text%20Document.txt",
     "scope": "Hiyuki: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -475,7 +475,7 @@
     "id": "assets-iuno",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Iuno/New%20Text%20Document.txt",
     "scope": "Iuno: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -483,7 +483,7 @@
     "id": "assets-jianxin",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Jianxin/New%20Text%20Document.txt",
     "scope": "Jianxin: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -491,7 +491,7 @@
     "id": "assets-jingran",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Jingran/Materials.txt",
     "scope": "Jingran: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -499,7 +499,7 @@
     "id": "assets-jinhsi",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Jinhsi/New%20Text%20Document.txt",
     "scope": "Jinhsi: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "O resumo do texto e o catálogo original concordam: Howler Core, Elegy Tacet Core e Loong’s Pearl. A tabela por etapa foi colada de Roccia e foi descartada; preservada a tabela previamente conferida da Jinhsi."
   },
@@ -507,7 +507,7 @@
     "id": "assets-jiyan",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Jiyan/New%20Text%20Document.txt",
     "scope": "Jiyan: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -515,7 +515,7 @@
     "id": "assets-lingyang",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Lingyang/New%20Text%20Document.txt",
     "scope": "Lingyang: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -523,7 +523,7 @@
     "id": "assets-lucilla",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Lucilla/New%20Text%20Document.txt",
     "scope": "Lucilla: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -531,7 +531,7 @@
     "id": "assets-lucy",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Lucy/New%20Text%20Document.txt",
     "scope": "Lucy: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -539,7 +539,7 @@
     "id": "assets-lumi",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Lumi/New%20Text%20Document.txt",
     "scope": "Lumi: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -547,7 +547,7 @@
     "id": "assets-lupa",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Lupa/New%20Text%20Document.txt",
     "scope": "Lupa: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -555,7 +555,7 @@
     "id": "assets-luuk-herssen",
     "url": "https://game8.co/games/Wuthering-Waves/archives/575852",
     "scope": "Luuk Herssen: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Pasta original contém somente retrato. Materiais complementados pelo guia Game8; custos por etapa seguem a tabela compartilhada."
   },
@@ -563,7 +563,7 @@
     "id": "assets-lynae",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Lynae/New%20Text%20Document.txt",
     "scope": "Lynae: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -571,7 +571,7 @@
     "id": "assets-mornye",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Mornye/New%20Text%20Document.txt",
     "scope": "Mornye: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -579,7 +579,7 @@
     "id": "assets-mortefi",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Mortefi/New%20Text%20Document.txt",
     "scope": "Mortefi: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -587,7 +587,7 @@
     "id": "assets-phrolova",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Phrolova/New%20Text%20Document.txt",
     "scope": "Phrolova: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -595,7 +595,7 @@
     "id": "assets-phoebe",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Proebe/New%20Text%20Document.txt",
     "scope": "Phoebe: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -603,7 +603,7 @@
     "id": "assets-qingxiao",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Qingxiao/New%20Text%20Document.txt",
     "scope": "Qingxiao: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -611,7 +611,7 @@
     "id": "assets-qiuyuan",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Qiuyuan/New%20Text%20Document.txt",
     "scope": "Qiuyuan: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -619,7 +619,7 @@
     "id": "assets-rebecca",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Rebecca/New%20Text%20Document.txt",
     "scope": "Rebecca: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -627,7 +627,7 @@
     "id": "assets-roccia",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Roccia/New%20Text%20Document.txt",
     "scope": "Roccia: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -635,7 +635,7 @@
     "id": "assets-rover-aero",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Rover/Rover%20Aero.txt",
     "scope": "Rover (Aero): materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -643,7 +643,7 @@
     "id": "assets-rover-havoc",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Rover/Rover%20Havoc.txt",
     "scope": "Rover (Havoc): materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -651,7 +651,7 @@
     "id": "assets-rover-spectro",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Rover/Rover%20Spectro.txt",
     "scope": "Rover (Spectro): materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -659,7 +659,7 @@
     "id": "assets-sanhua",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Sanhua/New%20Text%20Document.txt",
     "scope": "Sanhua: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -667,7 +667,7 @@
     "id": "assets-shorekeeper",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Shorekeeper/New%20Text%20Document.txt",
     "scope": "Shorekeeper: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -675,7 +675,7 @@
     "id": "assets-sigrika",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Sigrika/New%20Text%20Document.txt",
     "scope": "Sigrika: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -683,7 +683,7 @@
     "id": "assets-suisui",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Suisui/New%20Text%20Document.txt",
     "scope": "Suisui: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -691,7 +691,7 @@
     "id": "assets-taoqi",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Taoqi/New%20Text%20Document.txt",
     "scope": "Taoqi: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -699,7 +699,7 @@
     "id": "assets-verina",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Verina/New%20Text%20Document.txt",
     "scope": "Verina: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -707,7 +707,7 @@
     "id": "assets-xiangli-yao",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Xiangli/New%20Text%20Document.txt",
     "scope": "Xiangli Yao: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -715,7 +715,7 @@
     "id": "assets-yangyang",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Yangyang/New%20Text%20Document.txt",
     "scope": "Yangyang: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -723,7 +723,7 @@
     "id": "assets-yangyang-xuanling",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Yangyang%20Xuanling/New%20Text%20Document.txt",
     "scope": "Yangyang Xuanling: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -731,7 +731,7 @@
     "id": "assets-yinlin",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Yinlin/New%20Text%20Document.txt",
     "scope": "Yinlin: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -739,7 +739,7 @@
     "id": "assets-youhu",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Youhu/New%20Text%20Document.txt",
     "scope": "Youhu: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -747,7 +747,7 @@
     "id": "assets-yuanwu",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Yuanwu/New%20Text%20Document.txt",
     "scope": "Yuanwu: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -755,7 +755,7 @@
     "id": "assets-zani",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Zani/New%20Text%20Document.txt",
     "scope": "Zani: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -763,7 +763,7 @@
     "id": "assets-zhezhi",
     "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Zhezhi/New%20Text%20Document.txt",
     "scope": "Zhezhi: materiais de ascensão e Forte",
-    "consultedAt": "2026-09-15",
+    "consultedAt": "2026-12-18",
     "gameVersion": null,
     "note": "Texto fornecido pelo usuário. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
   },
@@ -1750,5 +1750,61 @@
     "consultedAt": "2026-09-17",
     "gameVersion": null,
     "note": "3 materiais de raridade inferior para 1 da próxima raridade, dentro da mesma família."
+  },
+  {
+    "id": "assets-hsin",
+    "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Hsin/hsin.akademiya.json",
+    "scope": "Hsin: materiais de ascensão e Forte",
+    "consultedAt": "2026-12-18",
+    "gameVersion": null,
+    "note": "Custos extraídos de https://wuwa.akademiya.app/en/characters/1311 (beta=false) por scripts/akademiya-character-source.mjs. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós de atributo; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
+  },
+  {
+    "id": "assets-lily",
+    "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Lily/lily.akademiya.json",
+    "scope": "Lily: materiais de ascensão e Forte",
+    "consultedAt": "2026-12-18",
+    "gameVersion": null,
+    "note": "Custos extraídos de https://wuwa.akademiya.app/en/characters/1512 (beta=false) por scripts/akademiya-character-source.mjs. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós de atributo; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
+  },
+  {
+    "id": "assets-rover-electro",
+    "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Rover/rover-electro.akademiya.json",
+    "scope": "Rover (Electro): materiais de ascensão e Forte",
+    "consultedAt": "2026-12-18",
+    "gameVersion": null,
+    "note": "Custos extraídos de https://wuwa.akademiya.app/en/characters/1310 (beta=false) por scripts/akademiya-character-source.mjs. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós de atributo; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
+  },
+  {
+    "id": "assets-suoming",
+    "url": "https://github.com/MiharaxD/tacet-thewuwaplanner/blob/main/source-assets/wuwa/characters/Suoming/suoming.akademiya.json",
+    "scope": "Suoming: materiais de ascensão e Forte",
+    "consultedAt": "2026-12-18",
+    "gameVersion": null,
+    "note": "Custos extraídos de https://wuwa.akademiya.app/en/characters/1312 (beta=false) por scripts/akademiya-character-source.mjs. Seis etapas de ascensão conferidas na importação. Totais de Forte incluem nós de atributo; o cálculo atual cobre os cinco Fortes, sem nós inerentes/bônus."
+  },
+  {
+    "id": "weapon-21020107",
+    "url": "https://wuwa.akademiya.app/en/weapons/21020107",
+    "scope": "Unspoken Rue: raridade, tipo, limites e custos por ascensão",
+    "consultedAt": "2026-09-15",
+    "gameVersion": null,
+    "note": "Custos incrementais por etapa, ordenados pelo limite de nível. Imagem © KURO GAMES, via Akademiya/static.nanoka.cc. Fonte consultada marca beta=false; não é confirmação independente de disponibilidade regional."
+  },
+  {
+    "id": "weapon-21030076",
+    "url": "https://wuwa.akademiya.app/en/weapons/21030076",
+    "scope": "Lullaby: raridade, tipo, limites e custos por ascensão",
+    "consultedAt": "2026-09-15",
+    "gameVersion": null,
+    "note": "Custos incrementais por etapa, ordenados pelo limite de nível. Imagem © KURO GAMES, via Akademiya/static.nanoka.cc. Fonte consultada marca beta=false; não é confirmação independente de disponibilidade regional."
+  },
+  {
+    "id": "weapon-21050116",
+    "url": "https://wuwa.akademiya.app/en/weapons/21050116",
+    "scope": "Blooming Jadehaven: raridade, tipo, limites e custos por ascensão",
+    "consultedAt": "2026-09-15",
+    "gameVersion": null,
+    "note": "Custos incrementais por etapa, ordenados pelo limite de nível. Imagem © KURO GAMES, via Akademiya/static.nanoka.cc. Fonte consultada marca beta=false; não é confirmação independente de disponibilidade regional."
   }
 ]

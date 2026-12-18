@@ -9,7 +9,7 @@ const portuguese=JSON.parse(await readFile('data/forte-descriptions-pt.json','ut
 await assertFingerprint('scripts/wuwa-reference.json',referenceHash,'scripts/wuwa-reference.json');
 await assertFingerprint('data',dataHash,'data');
 const pending=[...catalog.characters],result={},errors=[];
-const clean=text=>(text||'').replace(/<[^>]*>/g,'').replace(/\{Cus:Sap,S=([^ ]+) P=([^ ]+) SapTag=\d+\}/g,'$2').replace(/\n\s*\n/g,'\n').trim();
+const clean=text=>(text||'').replace(/<[^>]*>/g,'').replace(/\{Cus:Sap,S=([^ ]+) P=([^ ]+) SapTag=\d+\}/g,'$2').replace(/\{Cus:Ipt,[^}]*?\bPC=([^ }]+)[^}]*\}/g,'$1').replace(/\n\s*\n/g,'\n').trim();
 const normalize=name=>name.toLowerCase().replace(/[^a-z0-9]/g,'');
 await mkdir('assets/ui/forte',{recursive:true});
 await Promise.all(Array.from({length:5},async()=>{while(pending.length){

@@ -18,11 +18,11 @@ test('every supplied character folder and Rover form has a usable catalog entry'
     const entries=folder==='Luuk'
       ? db.catalog.characters.filter(c=>c.id==='luuk-herssen')
       : db.catalog.characters.filter(c=>c.sources.some(id=>db.sources.find(s=>s.id===id)?.url.includes(prefix)));
-    assert.equal(entries.length,folder==='Rover'?3:1,folder);
+    assert.equal(entries.length,folder==='Rover'?4:1,folder);
     for(const entry of entries)assert.equal(entry.image,`./assets/characters/icons/${entry.id}.webp`);
   }
-  assert.equal(db.catalog.characters.length,57);
-  assert.equal(new Set(db.catalog.characters.map(c=>c.id)).size,57);
+  assert.equal(db.catalog.characters.length,61);
+  assert.equal(new Set(db.catalog.characters.map(c=>c.id)).size,61);
 });
 
 test('all character and material artwork exists and is a real image', async () => {

@@ -1,0 +1,27 @@
+{
+  "id": "suoming",
+  "name": "Suoming",
+  "element": "Electro",
+  "weapon": "Sword",
+  "rarity": 5,
+  "enemy": "howler",
+  "forgery": "broken-wing-polarizer",
+  "flower": "miasmic-branch",
+  "boss": "forged-empyreans-sigh",
+  "weekly": "remnant-of-the-wheel",
+  "image": "./assets/characters/icons/suoming.webp",
+  "sources": [
+    "assets-suoming",
+    "wuwa-akademiya"
+  ],
+  "ascensionVerified": true,
+  "forteVerified": true,
+  "art": {
+    "icon": "./assets/characters/icons/suoming.webp",
+    "banner": "./assets/characters/cards/suoming.webp",
+    "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_76_UI.webp",
+    "gallery": "https://wutheringwaves.fandom.com/wiki/Suoming/Gallery",
+    "card": "./assets/characters/cards/suoming.webp",
+    "artSource": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_Suoming_UI.webp"
+  }
+}

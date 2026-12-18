@@ -14,9 +14,9 @@ test('content compiles to the committed runtime data without losing fields or or
     const actual = JSON.parse(await readFile(`data/${name}.json`, 'utf8'));
     assert.deepEqual(expected, actual, name);
   }
-  assert.equal(content.catalog.characters.length, 57);
-  assert.equal(content.catalog.weapons.length, 120);
-  assert.equal(content.catalog.materials.length, 153);
+  assert.equal(content.catalog.characters.length, 61);
+  assert.equal(content.catalog.weapons.length, 123);
+  assert.equal(content.catalog.materials.length, 157);
   assert.equal(content.catalog.characters.find(row => row.id === 'rover-spectro').sharedProgress, 'rover');
   assert.ok(content.catalog.characters.find(row => row.id === 'rover-spectro').ascension);
   assert.ok(content.art.aemeath.bannerPosition);

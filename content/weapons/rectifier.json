@@ -1,5 +1,53 @@
 [
   {
+    "id": "blooming-jadehaven",
+    "name": "Blooming Jadehaven",
+    "type": "Rectifier",
+    "rarity": 5,
+    "enemy": "exoswarm-core",
+    "forgery": "spliced-string",
+    "maxLevel": 90,
+    "maxAscension": 6,
+    "ascensionCosts": [
+      {
+        "shell": 10000,
+        "exoswarm-core-0": 6
+      },
+      {
+        "shell": 20000,
+        "spliced-string-0": 6,
+        "exoswarm-core-1": 6
+      },
+      {
+        "shell": 40000,
+        "spliced-string-1": 8,
+        "exoswarm-core-2": 4
+      },
+      {
+        "shell": 60000,
+        "spliced-string-2": 6,
+        "exoswarm-core-2": 6
+      },
+      {
+        "shell": 80000,
+        "spliced-string-3": 8,
+        "exoswarm-core-3": 4
+      },
+      {
+        "shell": 120000,
+        "spliced-string-3": 12,
+        "exoswarm-core-3": 8
+      }
+    ],
+    "image": "./assets/weapons/21050116.webp",
+    "sources": [
+      "weapon-skill-materials",
+      "weapon-21050116",
+      "weapon-xp-rarities"
+    ],
+    "ascensionVerified": true
+  },
+  {
     "id": "boson-astrolabe",
     "name": "Boson Astrolabe",
     "type": "Rectifier",

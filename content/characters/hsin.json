@@ -1,0 +1,27 @@
+{
+  "id": "hsin",
+  "name": "Hsin",
+  "element": "Electro",
+  "weapon": "Rectifier",
+  "rarity": 5,
+  "enemy": "autopuppet-kernel",
+  "forgery": "spliced-string",
+  "flower": "bloom-of-hearkening",
+  "boss": "solidaritys-loneflame",
+  "weekly": "remnant-of-the-wheel",
+  "image": "./assets/characters/icons/hsin.webp",
+  "sources": [
+    "assets-hsin",
+    "wuwa-akademiya"
+  ],
+  "ascensionVerified": true,
+  "forteVerified": true,
+  "art": {
+    "icon": "./assets/characters/icons/hsin.webp",
+    "banner": "./assets/characters/cards/hsin.webp",
+    "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_75_UI.webp",
+    "gallery": "https://wutheringwaves.fandom.com/wiki/Hsin/Gallery",
+    "card": "./assets/characters/cards/hsin.webp",
+    "artSource": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_Xin_UI.webp"
+  }
+}

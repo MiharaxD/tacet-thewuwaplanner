@@ -1,5 +1,53 @@
 [
   {
+    "id": "lullaby",
+    "name": "Lullaby",
+    "type": "Pistols",
+    "rarity": 5,
+    "enemy": "fractured-exoswarm-pendant",
+    "forgery": "incomplete-combustor",
+    "maxLevel": 90,
+    "maxAscension": 6,
+    "ascensionCosts": [
+      {
+        "shell": 10000,
+        "fractured-exoswarm-pendant-0": 6
+      },
+      {
+        "shell": 20000,
+        "incomplete-combustor-0": 6,
+        "fractured-exoswarm-pendant-1": 6
+      },
+      {
+        "shell": 40000,
+        "incomplete-combustor-1": 8,
+        "fractured-exoswarm-pendant-2": 4
+      },
+      {
+        "shell": 60000,
+        "incomplete-combustor-2": 6,
+        "fractured-exoswarm-pendant-2": 6
+      },
+      {
+        "shell": 80000,
+        "incomplete-combustor-3": 8,
+        "fractured-exoswarm-pendant-3": 4
+      },
+      {
+        "shell": 120000,
+        "incomplete-combustor-3": 12,
+        "fractured-exoswarm-pendant-3": 8
+      }
+    ],
+    "image": "./assets/weapons/21030076.webp",
+    "sources": [
+      "weapon-skill-materials",
+      "weapon-21030076",
+      "weapon-xp-rarities"
+    ],
+    "ascensionVerified": true
+  },
+  {
     "id": "lux-umbra",
     "name": "Lux & Umbra",
     "type": "Pistols",

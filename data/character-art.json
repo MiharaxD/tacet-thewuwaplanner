@@ -204,6 +204,14 @@
     "bannerKind": "splash",
     "bannerPosition": "50% 45%"
   },
+  "hsin": {
+    "icon": "./assets/characters/icons/hsin.webp",
+    "banner": "./assets/characters/cards/hsin.webp",
+    "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_75_UI.webp",
+    "gallery": "https://wutheringwaves.fandom.com/wiki/Hsin/Gallery",
+    "card": "./assets/characters/cards/hsin.webp",
+    "artSource": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_Xin_UI.webp"
+  },
   "iuno": {
     "icon": "./assets/characters/icons/iuno.webp",
     "banner": "./assets/characters/splash/iuno.webp",
@@ -258,6 +266,14 @@
     "bannerSource": "https://static.wikia.nocookie.net/wutheringwaves/images/1/17/Jinhsi_Splash_Art.png/revision/latest?cb=20240628004816",
     "bannerKind": "splash",
     "bannerPosition": "50% 45%"
+  },
+  "lily": {
+    "icon": "./assets/characters/icons/lily.webp",
+    "banner": "./assets/characters/cards/lily.webp",
+    "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_77_UI.webp",
+    "gallery": "https://wutheringwaves.fandom.com/wiki/Lily/Gallery",
+    "card": "./assets/characters/cards/lily.webp",
+    "artSource": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_Lili_UI.webp"
   },
   "lingyang": {
     "icon": "./assets/characters/icons/lingyang.webp",
@@ -426,6 +442,14 @@
     "card": "./assets/characters/cards/rover-aero.webp",
     "artSource": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_zhujue_UI.webp"
   },
+  "rover-electro": {
+    "icon": "./assets/characters/icons/rover-electro.webp",
+    "banner": "./assets/characters/cards/rover-electro.webp",
+    "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_5_UI.webp",
+    "gallery": "https://wutheringwaves.fandom.com/wiki/Rover%3A_Electro/Gallery",
+    "card": "./assets/characters/cards/rover-electro.webp",
+    "artSource": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_zhujue_UI.webp"
+  },
   "rover-havoc": {
     "icon": "./assets/characters/icons/rover-havoc.webp",
     "banner": "./assets/characters/cards/rover-havoc.webp",
@@ -482,6 +506,14 @@
     "bannerSource": "https://static.wikia.nocookie.net/wutheringwaves/images/d/d6/Suisui_Splash_Art.png/revision/latest?cb=20260626165439",
     "bannerKind": "splash",
     "bannerPosition": "50% 45%"
+  },
+  "suoming": {
+    "icon": "./assets/characters/icons/suoming.webp",
+    "banner": "./assets/characters/cards/suoming.webp",
+    "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_76_UI.webp",
+    "gallery": "https://wutheringwaves.fandom.com/wiki/Suoming/Gallery",
+    "card": "./assets/characters/cards/suoming.webp",
+    "artSource": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_Suoming_UI.webp"
   },
   "verina": {
     "icon": "./assets/characters/icons/verina.webp",

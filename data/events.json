@@ -24,38 +24,174 @@
       "permanent": true
     },
     {
-      "id": "convene-setembro-2026",
+      "id": "convene-3-8-fase-1",
       "type": "banner",
-      "title": "Convene Limitado",
+      "title": "Convene Limitado — Lily, Sigrika & Qiuyuan",
       "icon": "assets/events/convene/icon.webp",
-      "start": "2026-09-14T12:00:00-03:00",
-      "end": "2026-09-29T10:00:00-03:00",
+      "start": "2026-11-12T00:00:00-03:00",
+      "end": "2026-12-03T11:59:00-03:00",
       "banners": [
         {
-          "name": "Jingran",
-          "image": "assets/events/convene/jingran.webp"
+          "name": "Lily",
+          "image": "assets/characters/icons/lily.webp"
         },
         {
+          "name": "Sigrika",
+          "image": "assets/characters/icons/sigrika.webp"
+        },
+        {
+          "name": "Qiuyuan",
+          "image": "assets/characters/icons/qiuyuan.webp"
+        }
+      ]
+    },
+    {
+      "id": "convene-3-8-fase-2",
+      "type": "banner",
+      "title": "Convene Limitado — Hiyuki, Yangyang: Xuanling & Suisui",
+      "icon": "assets/events/convene/icon.webp",
+      "start": "2026-12-03T12:00:00-03:00",
+      "end": "2026-12-21T13:59:00-03:00",
+      "banners": [
+        {
           "name": "Hiyuki",
-          "image": "assets/events/convene/hiyuki.webp"
+          "image": "assets/characters/icons/hiyuki.webp"
+        },
+        {
+          "name": "Yangyang: Xuanling",
+          "image": "assets/characters/icons/yangyang-xuanling.webp"
+        },
+        {
+          "name": "Suisui",
+          "image": "assets/characters/icons/suisui.webp"
+        }
+      ]
+    },
+    {
+      "id": "second-coming-solaris-3-8",
+      "type": "event",
+      "title": "Second Coming of Solaris: Unwritten Dreams",
+      "icon": "assets/events/solaris-dreams.svg",
+      "start": "2026-11-12T00:00:00-03:00",
+      "end": "2026-12-21T05:59:00-03:00"
+    },
+    {
+      "id": "gifts-bygone-dreams-3-8",
+      "type": "event",
+      "title": "Gifts of Bygone Dreams (Login 7 dias)",
+      "icon": "assets/events/gifts-login.svg",
+      "start": "2026-11-12T00:00:00-03:00",
+      "end": "2026-12-21T05:59:00-03:00"
+    },
+    {
+      "id": "lahai-roi-blocks-turnabout-3-8",
+      "type": "event",
+      "title": "Lahai-Roi Blocks: Turnabout",
+      "icon": "assets/events/lahai-blocks.svg",
+      "start": "2026-11-19T06:00:00-03:00",
+      "end": "2026-12-03T05:59:00-03:00"
+    },
+    {
+      "id": "bountiful-crescendo-3-8",
+      "type": "event",
+      "title": "Bountiful Crescendo (Drop em Dobro: Materiais)",
+      "icon": "assets/events/bountiful-crescendo.svg",
+      "start": "2026-11-26T06:00:00-03:00",
+      "end": "2026-12-03T05:59:00-03:00"
+    },
+    {
+      "id": "lollo-campaign-groundwork-3-8",
+      "type": "event",
+      "title": "Lollo Campaign: Groundwork",
+      "icon": "assets/events/lollo-campaign.svg",
+      "start": "2026-12-03T06:00:00-03:00",
+      "end": "2026-12-17T05:59:00-03:00"
+    },
+    {
+      "id": "dreamfield-odyssey-3-8",
+      "type": "event",
+      "title": "Dreamfield Odyssey",
+      "icon": "assets/events/dreamfield-odyssey.svg",
+      "start": "2026-12-03T06:00:00-03:00",
+      "end": "2026-12-21T05:59:00-03:00"
+    },
+    {
+      "id": "whither-the-wind-3-8",
+      "type": "event",
+      "title": "Whither the Wind (Login Limitado)",
+      "icon": "assets/events/whither-wind.svg",
+      "start": "2026-12-07T06:00:00-03:00",
+      "end": "2026-12-21T05:59:00-03:00"
+    },
+    {
+      "id": "convene-4-0-fase-1",
+      "type": "banner",
+      "title": "Convene Limitado — Anna, Aemeath & Mornye",
+      "icon": "assets/events/convene/icon.webp",
+      "start": "2026-12-22T00:00:00-03:00",
+      "end": "2027-01-14T11:59:00-03:00",
+      "banners": [
+        {
+          "name": "Anna",
+          "image": "assets/events/convene/anna.webp"
+        },
+        {
+          "name": "Aemeath",
+          "image": "assets/characters/icons/aemeath.webp"
         },
         {
           "name": "Mornye",
-          "image": "assets/events/convene/mornye.webp"
-        },
-        {
-          "name": "Thousandfold Deliverance",
-          "image": "assets/events/convene/thousandfolddeliverance.webp"
-        },
-        {
-          "name": "Frostburn",
-          "image": "assets/events/convene/frostburn.webp"
-        },
-        {
-          "name": "Starfield Calibrator",
-          "image": "assets/events/convene/starfieldcalibrator.webp"
+          "image": "assets/characters/icons/mornye.webp"
         }
       ]
+    },
+    {
+      "id": "convene-4-0-fase-2",
+      "type": "banner",
+      "title": "Convene Limitado — Lucielle, Qingxiao & Denia",
+      "icon": "assets/events/convene/icon.webp",
+      "start": "2027-01-14T12:00:00-03:00",
+      "end": "2027-02-01T13:59:00-03:00",
+      "banners": [
+        {
+          "name": "Lucielle",
+          "image": "assets/events/convene/lucielle.webp"
+        },
+        {
+          "name": "Qingxiao",
+          "image": "assets/characters/icons/qingxiao.webp"
+        },
+        {
+          "name": "Denia",
+          "image": "assets/characters/icons/denia.webp"
+        }
+      ]
+    },
+    {
+      "id": "convene-cyberpunk-4-0",
+      "type": "banner",
+      "title": "Convene Colab Cyberpunk: Edgerunners — Lucy & Rebecca (última reprise)",
+      "icon": "assets/events/convene/icon.webp",
+      "start": "2026-12-22T00:00:00-03:00",
+      "end": "2027-02-01T13:59:00-03:00",
+      "banners": [
+        {
+          "name": "Lucy",
+          "image": "assets/characters/icons/lucy.webp"
+        },
+        {
+          "name": "Rebecca",
+          "image": "assets/characters/icons/rebecca.webp"
+        }
+      ]
+    },
+    {
+      "id": "presente-120-milhoes-downloads",
+      "type": "event",
+      "title": "Presente de 120 milhões de downloads (800 Astrite no correio)",
+      "icon": "assets/events/gifts-login.svg",
+      "start": "2026-12-11T09:20:00-03:00",
+      "end": "2026-12-31T12:59:00-03:00"
     },
     {
       "id": "torredaadversidade",

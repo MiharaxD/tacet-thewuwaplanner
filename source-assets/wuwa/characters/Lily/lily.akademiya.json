@@ -1,0 +1,183 @@
+{
+  "name": "Lily",
+  "characterId": 1512,
+  "source": "https://wuwa.akademiya.app/en/characters/1512",
+  "consultedAt": "2026-12-18",
+  "element": "Spectro",
+  "weapon": "Pistols",
+  "rarity": 5,
+  "ascension": [
+    {
+      "name": "LF Exoswarm Core",
+      "count": 4
+    },
+    {
+      "name": "MF Exoswarm Core",
+      "count": 12
+    },
+    {
+      "name": "HF Exoswarm Core",
+      "count": 12
+    },
+    {
+      "name": "FF Exoswarm Core",
+      "count": 4
+    },
+    {
+      "name": "Suncoveter's Reach",
+      "count": 46
+    },
+    {
+      "name": "Reverie Lily",
+      "count": 60
+    },
+    {
+      "name": "Shell Credit",
+      "count": 170000
+    }
+  ],
+  "forte": [
+    {
+      "name": "LF Exoswarm Core",
+      "count": 25
+    },
+    {
+      "name": "MF Exoswarm Core",
+      "count": 28
+    },
+    {
+      "name": "HF Exoswarm Core",
+      "count": 40
+    },
+    {
+      "name": "FF Exoswarm Core",
+      "count": 57
+    },
+    {
+      "name": "Incomplete Combustor",
+      "count": 25
+    },
+    {
+      "name": "Aftertune Combustor",
+      "count": 28
+    },
+    {
+      "name": "Remnant Combustor",
+      "count": 55
+    },
+    {
+      "name": "Reverb Combustor",
+      "count": 67
+    },
+    {
+      "name": "Gold in Memory",
+      "count": 26
+    },
+    {
+      "name": "Shell Credit",
+      "count": 2030000
+    }
+  ],
+  "ranks": [
+    [
+      {
+        "name": "LF Exoswarm Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 5000
+      }
+    ],
+    [
+      {
+        "name": "Suncoveter's Reach",
+        "count": 3
+      },
+      {
+        "name": "Reverie Lily",
+        "count": 4
+      },
+      {
+        "name": "MF Exoswarm Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 10000
+      }
+    ],
+    [
+      {
+        "name": "Suncoveter's Reach",
+        "count": 6
+      },
+      {
+        "name": "Reverie Lily",
+        "count": 8
+      },
+      {
+        "name": "MF Exoswarm Core",
+        "count": 8
+      },
+      {
+        "name": "Shell Credit",
+        "count": 15000
+      }
+    ],
+    [
+      {
+        "name": "Suncoveter's Reach",
+        "count": 9
+      },
+      {
+        "name": "Reverie Lily",
+        "count": 12
+      },
+      {
+        "name": "HF Exoswarm Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 20000
+      }
+    ],
+    [
+      {
+        "name": "Suncoveter's Reach",
+        "count": 12
+      },
+      {
+        "name": "Reverie Lily",
+        "count": 16
+      },
+      {
+        "name": "HF Exoswarm Core",
+        "count": 8
+      },
+      {
+        "name": "Shell Credit",
+        "count": 40000
+      }
+    ],
+    [
+      {
+        "name": "Suncoveter's Reach",
+        "count": 16
+      },
+      {
+        "name": "Reverie Lily",
+        "count": 20
+      },
+      {
+        "name": "FF Exoswarm Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 80000
+      }
+    ]
+  ]
+}

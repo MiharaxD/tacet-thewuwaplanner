@@ -1,0 +1,183 @@
+{
+  "name": "Suoming",
+  "characterId": 1312,
+  "source": "https://wuwa.akademiya.app/en/characters/1312",
+  "consultedAt": "2026-12-18",
+  "element": "Electro",
+  "weapon": "Sword",
+  "rarity": 5,
+  "ascension": [
+    {
+      "name": "LF Howler Core",
+      "count": 4
+    },
+    {
+      "name": "MF Howler Core",
+      "count": 12
+    },
+    {
+      "name": "HF Howler Core",
+      "count": 12
+    },
+    {
+      "name": "FF Howler Core",
+      "count": 4
+    },
+    {
+      "name": "Forged Empyrean's Sigh",
+      "count": 46
+    },
+    {
+      "name": "Miasmic Branch",
+      "count": 60
+    },
+    {
+      "name": "Shell Credit",
+      "count": 170000
+    }
+  ],
+  "forte": [
+    {
+      "name": "LF Howler Core",
+      "count": 25
+    },
+    {
+      "name": "MF Howler Core",
+      "count": 28
+    },
+    {
+      "name": "HF Howler Core",
+      "count": 40
+    },
+    {
+      "name": "FF Howler Core",
+      "count": 57
+    },
+    {
+      "name": "Broken Wing Polarizer",
+      "count": 25
+    },
+    {
+      "name": "Monowing Polarizer",
+      "count": 28
+    },
+    {
+      "name": "Polywing Polarizer",
+      "count": 55
+    },
+    {
+      "name": "Layered Wing Polarizer",
+      "count": 67
+    },
+    {
+      "name": "Remnant of the Wheel",
+      "count": 26
+    },
+    {
+      "name": "Shell Credit",
+      "count": 2030000
+    }
+  ],
+  "ranks": [
+    [
+      {
+        "name": "LF Howler Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 5000
+      }
+    ],
+    [
+      {
+        "name": "Forged Empyrean's Sigh",
+        "count": 3
+      },
+      {
+        "name": "Miasmic Branch",
+        "count": 4
+      },
+      {
+        "name": "MF Howler Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 10000
+      }
+    ],
+    [
+      {
+        "name": "Forged Empyrean's Sigh",
+        "count": 6
+      },
+      {
+        "name": "Miasmic Branch",
+        "count": 8
+      },
+      {
+        "name": "MF Howler Core",
+        "count": 8
+      },
+      {
+        "name": "Shell Credit",
+        "count": 15000
+      }
+    ],
+    [
+      {
+        "name": "Forged Empyrean's Sigh",
+        "count": 9
+      },
+      {
+        "name": "Miasmic Branch",
+        "count": 12
+      },
+      {
+        "name": "HF Howler Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 20000
+      }
+    ],
+    [
+      {
+        "name": "Forged Empyrean's Sigh",
+        "count": 12
+      },
+      {
+        "name": "Miasmic Branch",
+        "count": 16
+      },
+      {
+        "name": "HF Howler Core",
+        "count": 8
+      },
+      {
+        "name": "Shell Credit",
+        "count": 40000
+      }
+    ],
+    [
+      {
+        "name": "Forged Empyrean's Sigh",
+        "count": 16
+      },
+      {
+        "name": "Miasmic Branch",
+        "count": 20
+      },
+      {
+        "name": "FF Howler Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 80000
+      }
+    ]
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "name": "Rover: Electro",
+  "characterId": 1310,
+  "source": "https://wuwa.akademiya.app/en/characters/1310",
+  "consultedAt": "2026-12-18",
+  "element": "Electro",
+  "weapon": "Sword",
+  "rarity": 5,
+  "ascension": [
+    {
+      "name": "LF Whisperin Core",
+      "count": 4
+    },
+    {
+      "name": "MF Whisperin Core",
+      "count": 12
+    },
+    {
+      "name": "HF Whisperin Core",
+      "count": 12
+    },
+    {
+      "name": "FF Whisperin Core",
+      "count": 4
+    },
+    {
+      "name": "Mysterious Code",
+      "count": 5
+    },
+    {
+      "name": "Pecok Flower",
+      "count": 60
+    },
+    {
+      "name": "Shell Credit",
+      "count": 170000
+    }
+  ],
+  "forte": [
+    {
+      "name": "LF Whisperin Core",
+      "count": 25
+    },
+    {
+      "name": "MF Whisperin Core",
+      "count": 28
+    },
+    {
+      "name": "HF Whisperin Core",
+      "count": 40
+    },
+    {
+      "name": "FF Whisperin Core",
+      "count": 57
+    },
+    {
+      "name": "Broken Wing Polarizer",
+      "count": 25
+    },
+    {
+      "name": "Monowing Polarizer",
+      "count": 28
+    },
+    {
+      "name": "Polywing Polarizer",
+      "count": 55
+    },
+    {
+      "name": "Layered Wing Polarizer",
+      "count": 67
+    },
+    {
+      "name": "We Who Question",
+      "count": 26
+    },
+    {
+      "name": "Shell Credit",
+      "count": 2030000
+    }
+  ],
+  "ranks": [
+    [
+      {
+        "name": "LF Whisperin Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 5000
+      }
+    ],
+    [
+      {
+        "name": "Mysterious Code",
+        "count": 1
+      },
+      {
+        "name": "Pecok Flower",
+        "count": 4
+      },
+      {
+        "name": "MF Whisperin Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 10000
+      }
+    ],
+    [
+      {
+        "name": "Mysterious Code",
+        "count": 1
+      },
+      {
+        "name": "Pecok Flower",
+        "count": 8
+      },
+      {
+        "name": "MF Whisperin Core",
+        "count": 8
+      },
+      {
+        "name": "Shell Credit",
+        "count": 15000
+      }
+    ],
+    [
+      {
+        "name": "Mysterious Code",
+        "count": 1
+      },
+      {
+        "name": "Pecok Flower",
+        "count": 12
+      },
+      {
+        "name": "HF Whisperin Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 20000
+      }
+    ],
+    [
+      {
+        "name": "Mysterious Code",
+        "count": 1
+      },
+      {
+        "name": "Pecok Flower",
+        "count": 16
+      },
+      {
+        "name": "HF Whisperin Core",
+        "count": 8
+      },
+      {
+        "name": "Shell Credit",
+        "count": 40000
+      }
+    ],
+    [
+      {
+        "name": "Mysterious Code",
+        "count": 1
+      },
+      {
+        "name": "Pecok Flower",
+        "count": 20
+      },
+      {
+        "name": "FF Whisperin Core",
+        "count": 4
+      },
+      {
+        "name": "Shell Credit",
+        "count": 80000
+      }
+    ]
+  ]
+}
